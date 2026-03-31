@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Cleveland Caster</title>
+    <meta name="description" content="Contact Cleveland Caster for quality wholesale casters and wheels. Located in Cleveland, Ohio.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="mailto:info@clevelandcaster.com"><i class="fas fa-envelope"></i> info@clevelandcaster.com</a>
+                <a href="tel:4403331443"><i class="fas fa-phone"></i> (440) 333-1443</a>
+            </div>
+            <div class="top-bar-right">
+                <span><i class="fas fa-map-marker-alt"></i> 19885 Detroit Rd., #243, Cleveland, OH 44116</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-cog"></i></div>
+                <div class="logo-text">
+                    <span class="logo-name">Cleveland</span>
+                    <span class="logo-name-bold">Caster</span>
+                </div>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Our Products <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="products.html">All Products</a>
+                        <a href="products.html#industrial">Industrial Casters</a>
+                        <a href="products.html#heavy-duty">Heavy Duty Casters</a>
+                        <a href="products.html#light-medium">Light & Medium Duty</a>
+                        <a href="products.html#specialty">Specialty Casters</a>
+                        <a href="catalog.html">DSC Catalog 2023</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <div class="search-box" id="searchBox">
+                    <input type="text" placeholder="Search products..." id="searchInput">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <button class="search-toggle" id="searchToggle"><i class="fas fa-search"></i></button>
+                <a href="contact.html" class="btn btn-primary btn-nav">Get Quote</a>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container page-hero-content">
+            <h1>Contact Us</h1>
+            <p>Have questions about our caster products? Ready to place an order? We're here to help you find the right solution.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h2>Contact Us for Durable Casters and Wheels</h2>
+                <p>At Cleveland Caster, we specialize in providing a wide range of durable casters and wheels suitable for various industries. Our goal is to showcase our expertise and offer unparalleled products to meet your specific needs. Contact us today to learn more about how we can support your business.</p>
+
+                <div class="contact-details">
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>19885 Detroit Rd., #243<br>Cleveland, Ohio 44116</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:4403331443">(440) 333-1443</a>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:info@clevelandcaster.com">info@clevelandcaster.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Mon - Fri: 8:00 AM - 5:00 PM<br>Sat - Sun: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <h3>Send Us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>Name <span class="required">*</span></label>
+                        <input type="text" name="name" required placeholder="Your full name">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email <span class="required">*</span></label>
+                            <input type="email" name="email" required placeholder="you@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="tel" name="phone" placeholder="(440) 000-0000">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <select name="subject">
+                            <option value="">Select a subject...</option>
+                            <option value="quote">Request a Quote</option>
+                            <option value="product">Product Inquiry</option>
+                            <option value="order">Order Status</option>
+                            <option value="support">Technical Support</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea name="message" placeholder="Tell us how we can help you..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        Submit Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section style="padding: 0; background: var(--gray-100);">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2987.5!2d-81.8!3d41.47!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s19885+Detroit+Rd+Cleveland+OH+44116!5e0!3m2!1sen!2sus!4v1"
+            width="100%" height="400" style="border:0; display:block;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon"><i class="fas fa-cog"></i></div>
+                        <div class="logo-text">
+                            <span class="logo-name">Cleveland</span>
+                            <span class="logo-name-bold">Caster</span>
+                        </div>
+                    </div>
+                    <p>Your trusted source for quality industrial casters and wheels. Serving businesses across Ohio with durable mobility solutions.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Our Products</a>
+                    <a href="catalog.html">DSC Catalog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <a href="products.html#industrial">Industrial Casters</a>
+                    <a href="products.html#heavy-duty">Heavy Duty Casters</a>
+                    <a href="products.html#light-medium">Light & Medium Duty</a>
+                    <a href="products.html#specialty">Specialty Casters</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>19885 Detroit Rd., #243<br>Cleveland, Ohio 44116</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:4403331443">(440) 333-1443</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@clevelandcaster.com">info@clevelandcaster.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cleveland Caster. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
